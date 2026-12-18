@@ -420,11 +420,11 @@ made_on,ticker,name,kind,horizon,bias,confidence,p_up,entry_date,entry_close,sta
 2026-12-10,INFY.NS,INFY.NS,setup,5,neutral,none,0.551,2026-12-08,1228.9,unscored,,,
 2026-12-10,ICICIBANK.NS,ICICIBANK.NS,setup,5,neutral,none,0.471,2026-12-08,1666.5,unscored,,,
 2026-12-11,^NSEI,Nifty 50,global_cue,1,bearish,moderate,0.309,2026-12-09,25963.35,hit,2026-12-10,25719.45,-0.94
-2026-12-11,^NSEI,Nifty 50,setup,5,bullish,low,0.605,2026-12-09,25963.35,open,,,
+2026-12-11,^NSEI,Nifty 50,setup,5,bullish,low,0.605,2026-12-09,25963.35,miss,2026-12-16,25666.7,-1.14
 2026-12-11,^NSEBANK,Bank Nifty,setup,5,neutral,none,0.59,2026-12-09,64295.95,unscored,,,
 2026-12-11,RELIANCE.NS,RELIANCE.NS,setup,5,neutral,none,0.507,2026-12-09,1324.9,unscored,,,
 2026-12-11,TCS.NS,TCS.NS,setup,5,neutral,none,0.5,2026-12-09,2693.0,unscored,,,
-2026-12-11,HDFCBANK.NS,HDFCBANK.NS,setup,5,bullish,low,0.758,2026-12-09,866.5,open,,,
+2026-12-11,HDFCBANK.NS,HDFCBANK.NS,setup,5,bullish,low,0.758,2026-12-09,866.5,hit,2026-12-16,879.0,1.44
 2026-12-11,INFY.NS,INFY.NS,setup,5,neutral,none,0.566,2026-12-09,1252.8,unscored,,,
 2026-12-11,ICICIBANK.NS,ICICIBANK.NS,setup,5,neutral,none,0.474,2026-12-09,1665.3,unscored,,,
 2026-12-14,^NSEI,Nifty 50,global_cue,1,neutral,none,0.569,2026-12-11,25921.8,unscored,,,
@@ -451,7 +451,7 @@ made_on,ticker,name,kind,horizon,bias,confidence,p_up,entry_date,entry_close,sta
 2026-12-16,HDFCBANK.NS,HDFCBANK.NS,setup,5,neutral,none,0.472,2026-12-14,875.0,unscored,,,
 2026-12-16,INFY.NS,INFY.NS,setup,5,bullish,moderate,0.647,2026-12-14,1189.2,open,,,
 2026-12-16,ICICIBANK.NS,ICICIBANK.NS,setup,5,neutral,none,0.482,2026-12-14,1678.4,unscored,,,
-2026-12-17,^NSEI,Nifty 50,global_cue,1,bullish,moderate,0.682,2026-12-15,25900.6,open,,,
+2026-12-17,^NSEI,Nifty 50,global_cue,1,bullish,moderate,0.682,2026-12-15,25900.6,miss,2026-12-16,25666.7,-0.9
 2026-12-17,^NSEI,Nifty 50,setup,5,bullish,low,0.601,2026-12-15,25900.6,open,,,
 2026-12-17,^NSEBANK,Bank Nifty,setup,5,neutral,none,0.589,2026-12-15,64081.75,unscored,,,
 2026-12-17,RELIANCE.NS,RELIANCE.NS,setup,5,neutral,none,0.508,2026-12-15,1271.0,unscored,,,
@@ -459,3 +459,11 @@ made_on,ticker,name,kind,horizon,bias,confidence,p_up,entry_date,entry_close,sta
 2026-12-17,HDFCBANK.NS,HDFCBANK.NS,setup,5,neutral,none,0.505,2026-12-15,874.2,unscored,,,
 2026-12-17,INFY.NS,INFY.NS,setup,5,neutral,none,0.562,2026-12-15,1164.1,unscored,,,
 2026-12-17,ICICIBANK.NS,ICICIBANK.NS,setup,5,neutral,none,0.486,2026-12-15,1667.5,unscored,,,
+2026-12-18,^NSEI,Nifty 50,global_cue,1,bullish,moderate,0.682,2026-12-16,25666.7,open,,,
+2026-12-18,^NSEI,Nifty 50,setup,5,neutral,none,0.472,2026-12-16,25666.7,unscored,,,
+2026-12-18,^NSEBANK,Bank Nifty,setup,5,neutral,none,0.479,2026-12-16,63250.95,unscored,,,
+2026-12-18,RELIANCE.NS,RELIANCE.NS,setup,5,neutral,none,0.5,2026-12-16,1240.0,unscored,,,
+2026-12-18,TCS.NS,TCS.NS,setup,5,bullish,moderate,0.628,2026-12-16,2562.1,open,,,
+2026-12-18,HDFCBANK.NS,HDFCBANK.NS,setup,5,neutral,none,0.505,2026-12-16,879.0,unscored,,,
+2026-12-18,INFY.NS,INFY.NS,setup,5,bearish,low,0.386,2026-12-16,1127.8,open,,,
+2026-12-18,ICICIBANK.NS,ICICIBANK.NS,setup,5,neutral,none,0.514,2026-12-16,1633.3,unscored,,,
