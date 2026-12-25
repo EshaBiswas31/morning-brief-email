@@ -463,9 +463,9 @@ made_on,ticker,name,kind,horizon,bias,confidence,p_up,entry_date,entry_close,sta
 2026-12-18,^NSEI,Nifty 50,setup,5,neutral,none,0.472,2026-12-16,25666.7,unscored,,,
 2026-12-18,^NSEBANK,Bank Nifty,setup,5,neutral,none,0.479,2026-12-16,63250.95,unscored,,,
 2026-12-18,RELIANCE.NS,RELIANCE.NS,setup,5,neutral,none,0.5,2026-12-16,1240.0,unscored,,,
-2026-12-18,TCS.NS,TCS.NS,setup,5,bullish,moderate,0.628,2026-12-16,2562.1,open,,,
+2026-12-18,TCS.NS,TCS.NS,setup,5,bullish,moderate,0.628,2026-12-16,2562.1,miss,2026-12-23,2500.0,-2.42
 2026-12-18,HDFCBANK.NS,HDFCBANK.NS,setup,5,neutral,none,0.505,2026-12-16,879.0,unscored,,,
-2026-12-18,INFY.NS,INFY.NS,setup,5,bearish,low,0.386,2026-12-16,1127.8,open,,,
+2026-12-18,INFY.NS,INFY.NS,setup,5,bearish,low,0.386,2026-12-16,1127.8,hit,2026-12-23,1106.0,-1.93
 2026-12-18,ICICIBANK.NS,ICICIBANK.NS,setup,5,neutral,none,0.514,2026-12-16,1633.3,unscored,,,
 2026-12-21,^NSEI,Nifty 50,global_cue,1,bullish,moderate,0.68,2026-12-18,25728.55,miss,2026-12-21,25562.55,-0.65
 2026-12-21,^NSEI,Nifty 50,setup,5,neutral,none,0.597,2026-12-18,25728.55,unscored,,,
@@ -499,3 +499,11 @@ made_on,ticker,name,kind,horizon,bias,confidence,p_up,entry_date,entry_close,sta
 2026-12-24,HDFCBANK.NS,HDFCBANK.NS,setup,5,neutral,none,0.5,2026-12-22,864.7,unscored,,,
 2026-12-24,INFY.NS,INFY.NS,setup,5,neutral,none,0.491,2026-12-22,1118.1,unscored,,,
 2026-12-24,ICICIBANK.NS,ICICIBANK.NS,setup,5,neutral,none,0.466,2026-12-22,1620.0,unscored,,,
+2026-12-25,^NSEI,Nifty 50,global_cue,1,neutral,none,0.569,2026-12-23,25526.0,unscored,,,
+2026-12-25,^NSEI,Nifty 50,setup,5,neutral,none,0.538,2026-12-23,25526.0,unscored,,,
+2026-12-25,^NSEBANK,Bank Nifty,setup,5,neutral,none,0.522,2026-12-23,62990.5,unscored,,,
+2026-12-25,RELIANCE.NS,RELIANCE.NS,setup,5,neutral,none,0.5,2026-12-23,1235.0,unscored,,,
+2026-12-25,TCS.NS,TCS.NS,setup,5,bullish,moderate,0.621,2026-12-23,2500.0,open,,,
+2026-12-25,HDFCBANK.NS,HDFCBANK.NS,setup,5,neutral,none,0.495,2026-12-23,865.0,unscored,,,
+2026-12-25,INFY.NS,INFY.NS,setup,5,neutral,none,0.491,2026-12-23,1106.0,unscored,,,
+2026-12-25,ICICIBANK.NS,ICICIBANK.NS,setup,5,neutral,none,0.466,2026-12-23,1632.1,unscored,,,
